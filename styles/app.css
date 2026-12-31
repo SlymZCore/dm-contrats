@@ -1,0 +1,30 @@
+/* Fenêtre du MJ : mêmes couleurs que le créateur de personnage. L'affiche a sa propre feuille. */
+.application.dmct-app { --dmct-bg: var(--wdm-bg-lifted, #14110d); --dmct-panel: #1b1712; --dmct-raise: #26211a; --dmct-line: #453d30; --dmct-well: #0a0908; --dmct-text: var(--wdm-ink-bright, #e0dac4); --dmct-soft: var(--wdm-ink, #b0a994); --dmct-brass: var(--wdm-gilt-hi, #d8a448); color: var(--dmct-text); }
+.application.dmct-app .window-content { display: grid; grid-template: minmax(0, 1fr) auto / 210px minmax(0, 1.25fr) minmax(0, 1fr); padding: 0; gap: 0; overflow: hidden; background: var(--dmct-bg); color: var(--dmct-text); font-size: 14px; line-height: 1.45; }
+.dmct-empty { grid-column: 1 / -1; padding: 24px; }
+.dmct-controls { display: flex; flex-direction: column; gap: 12px; padding: 16px; overflow: auto; background: var(--dmct-panel); border-right: 1px solid var(--dmct-line); }
+.dmct-controls label { display: grid; gap: 4px; color: var(--dmct-soft); font-size: 13px; }
+.application.dmct-app .dmct-controls :is(select, input) { box-sizing: border-box; width: 100%; height: 32px; padding: 0 8px; background: var(--dmct-well); border: 1px solid var(--dmct-line); border-radius: 4px; color: var(--dmct-text); font: inherit; }
+.dmct-controls :is(option, optgroup) { background: var(--dmct-well); color: var(--dmct-text); }
+.application.dmct-app :is(.dmct-controls, .dmct-foot) button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; width: auto; height: auto; min-height: 34px; margin: 0; padding: 5px 14px; background: var(--dmct-raise); border: 1px solid var(--dmct-line); border-radius: 4px; box-shadow: none; color: var(--dmct-text); font: inherit; font-weight: 500; text-shadow: none; text-transform: none; letter-spacing: 0; cursor: pointer; }
+.application.dmct-app :is(.dmct-controls, .dmct-foot) button:hover { border-color: var(--dmct-brass); background: #322b21; }
+.application.dmct-app :is(.dmct-controls, .dmct-foot) button.dmct-primary { background: var(--dmct-brass); border-color: var(--dmct-brass); color: #1b1508; font-weight: 600; }
+.application.dmct-app :is(.dmct-controls, .dmct-foot) button.dmct-primary:hover { background: #e2bd74; }
+.application.dmct-app :is(button, select, input, .dmct-public, .dmct-gm):focus-visible { outline: 2px solid var(--dmct-brass); outline-offset: -1px; }
+.dmct-public { overflow: auto; padding: 20px; background: #2b2219; }
+.dmct-public .dmcg-notice, .dmct-viewer .dmcg-notice { margin-inline: auto; }
+.dmct-gm { overflow: auto; padding: 16px 18px; border-left: 1px solid var(--dmct-line); }
+.application.dmct-app .dmct-gm :is(h2, h3) { margin: 16px 0 4px; border: 0; color: var(--dmct-brass); font-family: inherit; font-weight: 600; font-size: 15px; text-shadow: none; text-transform: none; letter-spacing: 0; }
+.application.dmct-app .dmct-gm h2 { margin-top: 0; font-size: 18px; color: var(--dmct-text); }
+.dmct-secret p { margin: 0 0 6px; }
+.dmct-secret ul { margin: 0; padding-left: 18px; }
+.dmct-secret li { margin-bottom: 5px; }
+.dmct-secret .dmct-beast { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.dmct-secret .dmct-beast img { flex: none; width: 72px; height: 72px; border: 1px solid #a88450; border-radius: 4px; object-fit: cover; object-position: top; }
+.dmct-secret .dmct-beast div { display: grid; gap: 1px; min-width: 0; }
+.dmct-secret .dmct-beast strong { font-size: 1.5em; line-height: 1.15; }
+.dmct-secret .dmct-known { margin-bottom: 12px; font-style: italic; }
+.dmct-secret .dmct-twist { margin: 10px 0; padding: 2px 12px 8px; background: #7a1f1433; border: 1px solid #a8483a; border-radius: 4px; }
+.dmct-secret table { margin: 4px 0 8px; font-size: 13px; }
+.dmct-foot { grid-column: 1 / -1; display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; padding: 10px 16px; border-top: 1px solid var(--dmct-line); background: var(--dmct-panel); }
+.application.dmct-viewer .window-content { max-height: 86vh; overflow: auto; padding: 16px; background: #2b2219; }
